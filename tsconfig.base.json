@@ -1,0 +1,27 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@confedws/common": ["libs/common/src/index.ts"],
+      "@confedws/db": ["libs/db/src/index.ts"],
+      "@confedws/dto": ["libs/dto/src/index.ts"],
+      "@confedws/entity": ["libs/entity/src/index.ts"],
+      "@confedws/redis": ["libs/redis/src/index.ts"],
+      "@confedws/shared": ["libs/shared/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
